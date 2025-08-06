@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subnetting - Perhitungan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="slide-header">
+        <div class="header-nav">
+            <button class="nav-tab" onclick="window.location.href='slide2.html'">Pengenalan</button>
+            <button class="nav-tab active" onclick="window.location.href='slide3.html'">Perhitungan</button>
+            <button class="nav-tab" onclick="window.location.href='slide4.html'">Tabel & Latihan</button>
+            <button class="nav-tab" onclick="window.location.href='slide5.html'">Topologi</button>
+            <button class="home-btn" onclick="window.location.href='index.html'">🏠</button>
+        </div>
+    </header>
+
+    <!-- Slide Content -->
+    <div class="slide-container">
+        <div class="slide-content">
+            <div class="slide-title">
+                <h1>Bagaimana cara menghitung subnet?</h1>
+            </div>
+            
+            <div class="slide-body">
+                <div class="content-section">
+                    <h2>Rumus Dasar Subnetting</h2>
+                    <div class="formula-grid">
+                        <div class="formula-card">
+                            <h3>Jumlah Subnet</h3>
+                            <div class="formula">2<sup>x</sup></div>
+                            <p>Gunakan rumus 2<sup>x</sup>, dimana x = bit yang dipinjam dari host</p>
+                            <div class="example">Contoh: Pinjam 3 bit, maka 2<sup>3</sup> = 8 subnet.</div>
+                        </div>
+
+                        <div class="formula-card">
+                            <h3>Jumlah Host per Subnet</h3>
+                            <div class="formula">2<sup>y</sup> - 2</div>
+                            <p>Gunakan rumus 2<sup>y</sup> - 2, dimana y = bit sisa untuk host</p>
+                            <div class="example">Kenapa dikurang 2? karena ada 1 untuk network id, 1 untuk broadcast</div>
+                        </div>
+
+                        <div class="formula-card">
+                            <h3>Blok Subnet</h3>
+                            <div class="formula">256 - nilai oktet terakhir subnet mask</div>
+                            <p>Dihitung dari 256 - angka oktet terakhir subnet mask.</p>
+                            <div class="example">Misal: subnet mask 255.255.255.224, maka 256 - 224 = 32.<br>
+                            Artinya, setiap subnet berbeda 32 alamat.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-section">
+                    <h2>Contoh Perhitungan</h2>
+                    <div class="case-study">
+                        <div class="case-title">Contoh Kasus: IP 192.168.1.0, kelas C.</div>
+                        <div class="steps-grid">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Tentukan Kelas IP</h4>
+                                    <p>IP 192.168.1.0 masuk dalam Kelas C dengan default mask /24 (255.255.255.0)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Tentukan Subnet Mask</h4>
+                                    <p>Misal menggunakan /27, maka 3 bit dipinjam dari bagian host (24 + 3 = 27)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Hitung Jumlah Subnet</h4>
+                                    <p>2<sup>3</sup> = 8 subnet</p>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Hitung Jumlah Host per Subnet</h4>
+                                    <p>2<sup>5</sup> - 2 = 30 host</p>
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
+                                    <h4>Hitung Blok Subnet</h4>
+                                    <p>256 - 224 = 32</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="slide-navigation">
+            <div class="nav-dots">
+                <span class="dot" onclick="window.location.href='index.html'"></span>
+                <span class="dot" onclick="window.location.href='slide2.html'"></span>
+                <span class="dot active"></span>
+                <span class="dot" onclick="window.location.href='slide4.html'"></span>
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-btn prev" onclick="window.location.href='slide2.html'">
+                    ← Sebelumnya
+                </button>
+                <button class="nav-btn next" onclick="window.location.href='slide4.html'">
+                    Selanjutnya →
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

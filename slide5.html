@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topologi Jaringan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="slide-header">
+        <div class="header-nav">
+            <button class="nav-tab" onclick="window.location.href='slide2.html'">Pengenalan</button>
+            <button class="nav-tab" onclick="window.location.href='slide3.html'">Perhitungan</button>
+            <button class="nav-tab" onclick="window.location.href='slide4.html'">Tabel & Latihan</button>
+            <button class="nav-tab active" onclick="window.location.href='slide5.html'">Topologi</button>
+            <button class="home-btn" onclick="window.location.href='index.html'">🏠</button>
+        </div>
+    </header>
+
+    <!-- Slide Content -->
+    <div class="slide-container">
+        <div class="slide-content">
+            <div class="slide-title">
+                <h1>Topologi Jaringan</h1>
+            </div>
+            
+            <div class="slide-body">
+                <div class="content-section">
+                    <p class="intro-text">Topologi jaringan: cara memetakan/merancang bagaimana perangkat computer, printer, switch, dan lain-lain bisa saling terhubung dalam satu sistem jaringan. contohnya topologi jaringan yang umum yaitu bus, ring, star, mesh, dan tree. Untuk mempelajari atau mensimulasikan berbagai topologi ini kita menggunakan aplikasi Cisco Packet Tracer.</p>
+                </div>
+
+                <div class="content-section">
+                    <h2>Apa itu Topologi Star?</h2>
+                    <div class="topology-content">
+                        <div class="topology-text">
+                            <p>Bayangkan bentuk bintang. seperti itulah kira-kira topologi star. Di sini, setiap komputer atau perangkat terhubung ke satu perangkat pusat. biasanya sebuah Hub atau Switch</p>
+                            
+                            <div class="usage-places">
+                                <h3>Sering dipakai di:</h3>
+                                <div class="places-grid">
+                                    <div class="place-item">🏥 Rumah sakit</div>
+                                    <div class="place-item">🏦 Bank</div>
+                                    <div class="place-item">🏫 Sekolah</div>
+                                    <div class="place-item">✈️ Bandara</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="topology-image">
+                            <img src="image.png" alt="Topologi Star" class="diagram-image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-section">
+                    <div class="pros-cons-grid">
+                        <div class="pros-section">
+                            <h3>✅ Kelebihan</h3>
+                            <ul class="pros-list">
+                                <li>Fleksibel untuk tambah/perluas jaringan</li>
+                                <li>Gampang deteksi masalah, kalau ada error tinggal cek hub/switch</li>
+                                <li>Tidak terlalu terpengaruh kalau satu perangkat mati</li>
+                                <li>Manajemen mudah</li>
+                                <li>Lebih aman</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="cons-section">
+                            <h3>❌ Kekurangan</h3>
+                            <ul class="cons-list">
+                                <li>Ketergantungan tinggi ke hub/switch, kalau mati semua jaringan ikut mati</li>
+                                <li>Butuh banyak kabel</li>
+                                <li>Terbatas jumlah port</li>
+                                <li>Potensi macet jika jaringan padat</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="slide-navigation">
+            <div class="nav-dots">
+                <span class="dot" onclick="window.location.href='index.html'"></span>
+                <span class="dot" onclick="window.location.href='slide2.html'"></span>
+                <span class="dot" onclick="window.location.href='slide3.html'"></span>
+                <span class="dot" onclick="window.location.href='slide4.html'"></span>
+                <span class="dot active"></span>
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-btn prev" onclick="window.location.href='slide4.html'">
+                    ← Sebelumnya
+                </button>
+                <button class="nav-btn finish" onclick="window.location.href='index.html'">
+                    Selesai
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subnetting - Pengenalan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="slide-header">
+        <div class="header-nav">
+            <button class="nav-tab active" onclick="window.location.href='slide2.html'">Pengenalan</button>
+            <button class="nav-tab" onclick="window.location.href='slide3.html'">Perhitungan</button>
+            <button class="nav-tab" onclick="window.location.href='slide4.html'">Tabel & Latihan</button>
+            <button class="nav-tab" onclick="window.location.href='slide5.html'">Topologi</button>
+            <button class="home-btn" onclick="window.location.href='index.html'">🏠</button>
+        </div>
+    </header>
+
+    <!-- Slide Content -->
+    <div class="slide-container">
+        <div class="slide-content">
+            <div class="slide-title">
+                <h1>Subnetting</h1>
+            </div>
+            
+            <div class="slide-body">
+                <div class="content-section">
+                    <h2>Pengertian</h2>
+                    <p>Di dunia jaringan computer, subnetting itu cara untuk memecah satu jaringan IP besar jadi beberapa jaringan kecil. Tujuannya supaya alamat IP tidak cepat habis, lebih aman, dan yang paling penting supaya traffic tidak menumpuk yang menjadi macet.</p>
+                </div>
+
+                <div class="content-section">
+                    <h2>Fungsi Subnetting</h2>
+                    <div class="function-grid">
+                        <div class="function-item">
+                            <div class="function-icon">📊</div>
+                            <div class="function-text">Efisiensi penggunaan IP Address</div>
+                        </div>
+                        <div class="function-item">
+                            <div class="function-icon">🚦</div>
+                            <div class="function-text">Mengurangi beban lalu lintas jaringan</div>
+                        </div>
+                        <div class="function-item">
+                            <div class="function-icon">🔒</div>
+                            <div class="function-text">Meningkatkan keamanan</div>
+                        </div>
+                        <div class="function-item">
+                            <div class="function-icon">⚙️</div>
+                            <div class="function-text">Mempermudah Manajemen Jaringan</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-section">
+                    <h2>IP Address itu dibagi Dua</h2>
+                    <p>Setiap alamat IPv4 punya 32bit. tetapi tidak semuanya untuk satu hal.</p>
+                    <div class="ip-division">
+                        <div class="ip-part">
+                            <div class="ip-label">Network ID (Net ID)</div>
+                            <div class="ip-desc">menunjukkan alamat dari jaringan mana</div>
+                        </div>
+                        <div class="ip-part">
+                            <div class="ip-label">Host ID</div>
+                            <div class="ip-desc">menunjukkan perangkat spesifik dalam jaringan itu</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="slide-navigation">
+            <div class="nav-dots">
+                <span class="dot" onclick="window.location.href='index.html'"></span>
+                <span class="dot active"></span>
+                <span class="dot" onclick="window.location.href='slide3.html'"></span>
+                <span class="dot" onclick="window.location.href='slide4.html'"></span>
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-btn prev" onclick="window.location.href='index.html'">
+                    ← Sebelumnya
+                </button>
+                <button class="nav-btn next" onclick="window.location.href='slide3.html'">
+                    Selanjutnya →
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
